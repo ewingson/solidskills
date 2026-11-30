@@ -81,6 +81,7 @@ Public Solid pod providers where users can create accounts:
 | igrant.io | https://igrant.io | NSS | Open |
 | solidcommunity.au | https://solidcommunity.au | CSS | Open |
 | privatedatapod.com | https://privatedatapod.com | CSS | Open |
+| upod.eu | https://www.upod.eu | own dev | Open |
 
 ## Feature Comparison
 
